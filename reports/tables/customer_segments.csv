@@ -1,0 +1,4 @@
+customer_segment,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Loyal,3116,185517,59.54,3.74,43.65,27.89,30.4,79.59,79.9,1
+Returning,701,42711,60.93,3.77,40.8,24.11,5.81,18.32,17.97,2
+New,83,4853,58.47,3.84,37.35,18.07,1.0,2.08,2.13,3

@@ -1,0 +1,86 @@
+check,sql,python,abs_diff,passed
+KPI orders,3900.0,3900.0,0.0,True
+KPI customers,3900.0,3900.0,0.0,True
+KPI total_revenue,233081.0,233081.0,0.0,True
+KPI average_order_value,59.76,59.76,0.0,True
+KPI median_order_value,60.0,60.0,0.0,True
+KPI min_order_value,20.0,20.0,0.0,True
+KPI max_order_value,100.0,100.0,0.0,True
+KPI avg_review_rating,3.75,3.75,0.0,True
+KPI discount_rate_pct,43.0,43.0,0.0,True
+KPI subscriber_rate_pct,27.0,27.0,0.0,True
+revenue by category: same members,4.0,4.0,0.0,True
+revenue by category: products,25.0,25.0,0.0,True
+revenue by category: orders,3900.0,3900.0,0.0,True
+revenue by category: revenue,233081.0,233081.0,0.0,True
+revenue by category: revenue_per_product,37038.8,37038.8,0.0,True
+revenue by category: aov,237.3,237.3,0.0,True
+revenue by category: revenue_share_pct,100.0,100.0,0.0,True
+product performance: same members,25.0,25.0,0.0,True
+product performance: orders,3900.0,3900.0,0.0,True
+product performance: revenue,233081.0,233081.0,0.0,True
+product performance: revenue_share_pct,99.99999999999999,99.99999999999999,0.0,True
+product ranking order identical,0.0,0.0,0.0,True
+product cumulative share (max abs diff),0.0,0.010000000000005116,0.010000000000005116,True
+top 10 products identical (order + revenue),0.0,0.0,0.0,True
+bottom 10 products identical (order + revenue),0.0,0.0,0.0,True
+revenue by region: same members,4.0,4.0,0.0,True
+revenue by region: states,50.0,50.0,0.0,True
+revenue by region: orders,3900.0,3900.0,0.0,True
+revenue by region: revenue,233081.0,233081.0,0.0,True
+revenue by region: revenue_per_state,18565.15,18565.15,0.0,True
+revenue by state: same members,50.0,50.0,0.0,True
+revenue by state: orders,3900.0,3900.0,0.0,True
+revenue by state: revenue,233081.0,233081.0,0.0,True
+revenue by state: aov,2989.62,2989.62,0.0,True
+revenue by season: same members,4.0,4.0,0.0,True
+revenue by season: orders,3900.0,3900.0,0.0,True
+revenue by season: revenue,233081.0,233081.0,0.0,True
+revenue by season: aov,239.07000000000002,239.07000000000002,0.0,True
+order value bands: same members,3.0,3.0,0.0,True
+order value bands: orders,3900.0,3900.0,0.0,True
+order value bands: revenue,233081.0,233081.0,0.0,True
+discount overall: same members,2.0,2.0,0.0,True
+discount overall: orders,3900.0,3900.0,0.0,True
+discount overall: revenue,233081.0,233081.0,0.0,True
+discount overall: aov,119.41,119.41,0.0,True
+discount overall: avg_rating,7.5,7.5,0.0,True
+discount by category: same members,4.0,4.0,0.0,True
+discount by category: aov_discounted,235.36,235.36,0.0020000000000024443,True
+discount by category: aov_full_price,238.85,238.849,0.003999999999997783,True
+discount by category: discount_rate_pct,173.55,173.55700000000002,0.0040000000000048885,True
+discount by product: same members,25.0,25.0,0.0,True
+discount by product: discount_rate_pct,1076.78,1076.756,0.005000000000002558,True
+discount by product: aov_discounted,1483.73,1483.733,0.005000000000002558,True
+discount by product: aov_full_price,1505.81,1505.801,0.005000000000002558,True
+customer segments: same members,3.0,3.0,0.0,True
+customer segments: customers,3900.0,3900.0,0.0,True
+customer segments: revenue,233081.0,233081.0,0.0,True
+customer segments: aov,178.94,178.94,0.0,True
+customer segments: revenue_share_pct,99.99000000000001,99.99,0.0,True
+customer segments: subscriber_rate_pct,70.07,70.07,0.0,True
+loyalty bands: same members,5.0,5.0,0.0,True
+loyalty bands: customers,3900.0,3900.0,0.0,True
+loyalty bands: revenue,233081.0,233081.0,0.0,True
+loyalty bands: aov,298.49,298.49,0.0,True
+age groups: same members,4.0,4.0,0.0,True
+age groups: customers,3900.0,3900.0,0.0,True
+age groups: revenue,233081.0,233081.0,0.0,True
+age groups: aov,238.98000000000002,238.98000000000002,0.0,True
+subscription: same members,2.0,2.0,0.0,True
+subscription: customers,3900.0,3900.0,0.0,True
+subscription: avg_spend,119.36,119.36,0.0,True
+subscription: total_revenue,233081.0,233081.0,0.0,True
+customer revenue concentration: same members,3.0,3.0,0.0,True
+customer revenue concentration: revenue_share_pct,114.37,114.37,0.0,True
+customer value deciles: same members,10.0,10.0,0.0,True
+customer value deciles: customers,3900.0,3900.0,0.0,True
+customer value deciles: share_pct,100.01,100.01,0.0,True
+original Q1 revenue (female),75191.0,75191.0,0.0,True
+original Q1 revenue (male),157890.0,157890.0,0.0,True
+original Q2 row count,839.0,839.0,0.0,True
+original Q7 New,83.0,83.0,0.0,True
+original Q7 Returning,701.0,701.0,0.0,True
+original Q7 Loyal,3116.0,3116.0,0.0,True
+original Q9 repeat buyers subscription=Yes,958.0,958.0,0.0,True
+original Q9 repeat buyers subscription=No,2518.0,2518.0,0.0,True

@@ -1,0 +1,4 @@
+spend_band,orders,revenue,order_share_pct,revenue_share_pct
+Low (<=40),1060,31772.0,27.18,13.63
+Medium (41-70),1393,77364.0,35.72,33.19
+High (>70),1447,123945.0,37.1,53.18

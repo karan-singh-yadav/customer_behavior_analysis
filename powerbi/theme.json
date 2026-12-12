@@ -1,0 +1,24 @@
+{
+  "name": "BehavioPredict Enterprise",
+  "dataColors": ["#1F3A5F", "#2A9D8F", "#E9A23B", "#8A94A6", "#C8553D", "#5B7DB1", "#7FC8BE", "#F2C879"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#1F3A5F",
+  "good": "#2A9D8F",
+  "neutral": "#E9A23B",
+  "bad": "#C8553D",
+  "maximum": "#1F3A5F",
+  "center": "#E9A23B",
+  "minimum": "#DCE4F0",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1F3A5F"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#374151"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 28, "color": "#1F3A5F"}
+  },
+  "visualStyles": {
+    "*": {"*": {
+      "border": [{"show": true, "color": {"solid": {"color": "#E5E7EB"}}, "radius": 6}],
+      "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}]
+    }}
+  }
+}

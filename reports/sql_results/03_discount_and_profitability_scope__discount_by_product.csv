@@ -1,0 +1,26 @@
+item_purchased,orders,discounted_orders,discount_rate_pct,aov_discounted,aov_full_price,aov_diff,discount_dependency,discount_rate_rank
+Hat,154,77,50.0,59.69,62.06,-2.37,Above overall rate (+5pp or more),1
+Sneakers,145,72,49.66,60.03,59.08,0.95,Above overall rate (+5pp or more),2
+Coat,161,79,49.07,56.58,58.6,-2.02,Above overall rate (+5pp or more),3
+Sweater,164,79,48.17,58.35,57.08,1.27,Above overall rate (+5pp or more),4
+Pants,171,81,47.37,59.72,58.37,1.35,Near overall rate,5
+Boots,144,67,46.53,62.72,62.55,0.17,Near overall rate,6
+Jeans,124,57,45.97,56.12,64.91,-8.79,Near overall rate,7
+Dress,166,75,45.18,58.24,65.41,-7.17,Near overall rate,8
+Hoodie,151,68,45.03,56.62,59.24,-2.62,Near overall rate,9
+Backpack,143,64,44.76,58.59,61.85,-3.26,Near overall rate,10
+Belt,161,72,44.72,58.79,60.7,-1.91,Near overall rate,11
+Jewelry,171,76,44.44,54.54,61.74,-7.2,Near overall rate,12
+Shorts,157,68,43.31,62.38,58.33,4.05,Near overall rate,13
+Gloves,140,60,42.86,58.6,62.01,-3.41,Near overall rate,14
+Scarf,157,67,42.68,60.66,61.08,-0.42,Near overall rate,15
+Shirt,169,71,42.01,61.31,61.01,0.3,Near overall rate,16
+T-shirt,147,61,41.5,66.44,60.41,6.03,Near overall rate,17
+Sunglasses,161,66,40.99,59.41,60.29,-0.88,Near overall rate,18
+Shoes,150,61,40.67,62.77,60.8,1.97,Near overall rate,19
+Jacket,163,65,39.88,53.78,58.7,-4.92,Near overall rate,20
+Handbag,153,61,39.87,57.95,57.85,0.1,Near overall rate,21
+Skirt,158,61,38.61,58.05,60.42,-2.37,Near overall rate,22
+Sandals,160,59,36.88,61.92,54.92,7.0,Below overall rate (-5pp or more),23
+Blouse,171,58,33.92,60.24,61.2,-0.96,Below overall rate (-5pp or more),24
+Socks,159,52,32.7,60.23,57.2,3.03,Below overall rate (-5pp or more),25

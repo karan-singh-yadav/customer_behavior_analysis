@@ -1,0 +1,3 @@
+gender,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Male,2652,157890,59.54,3.75,63.24,39.71,25.71,67.74,68.0,1
+Female,1248,75191,60.25,3.74,0.0,0.0,24.6,32.26,32.0,2

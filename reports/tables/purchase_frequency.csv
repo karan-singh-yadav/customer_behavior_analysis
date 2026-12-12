@@ -1,0 +1,8 @@
+frequency_of_purchases,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Every 3 Months,584,35088,60.08,3.77,44.18,26.37,24.96,15.05,14.97,1
+Annually,572,34419,60.17,3.76,41.61,27.97,24.56,14.77,14.67,2
+Quarterly,563,33771,59.98,3.73,42.81,24.87,26.85,14.49,14.44,3
+Bi-Weekly,547,33200,60.69,3.71,41.32,25.59,24.79,14.24,14.03,4
+Monthly,553,32810,59.33,3.77,42.86,26.94,25.28,14.08,14.18,5
+Fortnightly,542,32007,59.05,3.76,44.83,28.23,25.27,13.73,13.9,6
+Weekly,539,31786,58.97,3.76,43.41,29.13,25.77,13.64,13.82,7

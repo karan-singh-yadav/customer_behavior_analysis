@@ -1,0 +1,5 @@
+season,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Fall,975,60018,61.56,3.73,40.72,27.08,24.97,25.75,25.0,1
+Spring,999,58679,58.74,3.79,44.04,27.03,25.12,25.18,25.62,2
+Winter,971,58607,60.36,3.75,42.95,26.16,25.92,25.14,24.9,3
+Summer,955,55777,58.41,3.73,44.29,27.75,25.41,23.93,24.49,4

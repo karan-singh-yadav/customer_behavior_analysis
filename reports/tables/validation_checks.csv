@@ -1,0 +1,30 @@
+stage,check,passed,detail
+raw,dataset_not_empty,True,3900 rows
+raw,customer_id_present_and_unique,True,3900 unique ids
+raw,no_missing_values_outside_review_rating,True,ok
+raw,age_in_plausible_range_0_120,True,min=18 max=70
+raw,purchase_amount_positive,True,min=20 max=100
+raw,previous_purchases_non_negative,True,min=1
+raw,review_rating_between_1_and_5,True,min=2.5 max=5.0
+raw,subscription_status_is_Yes_or_No,True,
+raw,discount_applied_is_Yes_or_No,True,
+raw,gender_values_known,True,"['Female', 'Male']"
+raw,each_item_maps_to_exactly_one_category,True,max categories per item=1
+raw,all_locations_exist_in_state_region_reference,True,ok
+raw,all_purchase_frequencies_mapped,True,ok
+raw,no_exact_duplicate_rows,True,"{'exact_duplicate_rows': 0, 'duplicate_keys': 0, 'duplicate_rows_ignoring_key': 0}"
+raw,info_promo_code_used_identical_to_discount_applied,True,redundant column (dropped during cleaning)
+processed,dataset_not_empty,True,3900 rows
+processed,customer_id_present_and_unique,True,3900 unique ids
+processed,no_missing_values_outside_review_rating,True,ok
+processed,age_in_plausible_range_0_120,True,min=18 max=70
+processed,purchase_amount_positive,True,min=20 max=100
+processed,previous_purchases_non_negative,True,min=1
+processed,review_rating_between_1_and_5,True,min=2.5 max=5.0
+processed,subscription_status_is_Yes_or_No,True,
+processed,discount_applied_is_Yes_or_No,True,
+processed,gender_values_known,True,"['Female', 'Male']"
+processed,each_item_maps_to_exactly_one_category,True,max categories per item=1
+processed,all_locations_exist_in_state_region_reference,True,ok
+processed,all_purchase_frequencies_mapped,True,ok
+processed,no_exact_duplicate_rows,True,"{'exact_duplicate_rows': 0, 'duplicate_keys': 0, 'duplicate_rows_ignoring_key': 0}"

@@ -1,0 +1,19 @@
+column,dtype,non_null,missing,missing_pct,unique,min,mean,median,max,top_value
+customer_id,int64,3900,0,0.0,3900,1.0,1950.5,1950.5,3900.0,
+age,int64,3900,0,0.0,53,18.0,44.068,44.0,70.0,
+gender,str,3900,0,0.0,2,,,,,Male (2652)
+item_purchased,str,3900,0,0.0,25,,,,,Blouse (171)
+category,str,3900,0,0.0,4,,,,,Clothing (1737)
+purchase_amount,int64,3900,0,0.0,81,20.0,59.764,60.0,100.0,
+location,str,3900,0,0.0,50,,,,,Montana (96)
+size,str,3900,0,0.0,4,,,,,M (1755)
+color,str,3900,0,0.0,25,,,,,Olive (177)
+season,str,3900,0,0.0,4,,,,,Spring (999)
+review_rating,float64,3863,37,0.95,26,2.5,3.75,3.8,5.0,
+subscription_status,str,3900,0,0.0,2,,,,,No (2847)
+shipping_type,str,3900,0,0.0,6,,,,,Free Shipping (675)
+discount_applied,str,3900,0,0.0,2,,,,,No (2223)
+promo_code_used,str,3900,0,0.0,2,,,,,No (2223)
+previous_purchases,int64,3900,0,0.0,50,1.0,25.352,25.0,50.0,
+payment_method,str,3900,0,0.0,6,,,,,PayPal (677)
+frequency_of_purchases,str,3900,0,0.0,7,,,,,Every 3 Months (584)

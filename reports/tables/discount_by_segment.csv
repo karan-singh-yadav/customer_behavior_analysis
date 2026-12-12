@@ -1,0 +1,4 @@
+customer_segment,orders,discount_rate_pct,aov_discounted,aov_full_price,aov_diff,welch_p_value,bonferroni_significant_0.05
+Loyal,3116,43.646,59.304,59.717,-0.413,0.63,False
+Returning,701,40.799,59.43,61.961,-2.531,0.163,False
+New,83,37.349,56.774,59.481,-2.707,0.61,False

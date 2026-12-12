@@ -1,0 +1,4 @@
+customer_segment,sort_order,definition
+New,1,1 previous purchase
+Returning,2,2-10 previous purchases
+Loyal,3,11+ previous purchases

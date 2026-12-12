@@ -1,0 +1,13 @@
+dimension,member,orders,revenue,aov
+payment_method,Credit Card,671,40310.0,60.07
+payment_method,PayPal,677,40109.0,59.25
+payment_method,Cash,670,40002.0,59.7
+payment_method,Debit Card,636,38742.0,60.92
+payment_method,Venmo,634,37374.0,58.95
+payment_method,Bank Transfer,612,36544.0,59.71
+shipping_type,Free Shipping,675,40777.0,60.41
+shipping_type,Express,646,39067.0,60.48
+shipping_type,Store Pickup,650,38931.0,59.89
+shipping_type,Standard,654,38233.0,58.46
+shipping_type,2-Day Shipping,627,38080.0,60.73
+shipping_type,Next Day Air,648,37993.0,58.63

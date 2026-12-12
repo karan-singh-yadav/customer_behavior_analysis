@@ -1,0 +1,5 @@
+region,states,orders,revenue,aov,revenue_share_pct,revenue_per_state
+South,16,1271,75275.0,59.23,32.3,4704.69
+West,13,1018,62289.0,61.19,26.72,4791.46
+Midwest,12,937,55584.0,59.32,23.85,4632.0
+Northeast,9,674,39933.0,59.25,17.13,4437.0

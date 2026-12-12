@@ -1,0 +1,10 @@
+region,division,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank,states,revenue_per_state,orders_per_state
+West,Mountain,639,39199,61.34,3.74,41.78,27.07,26.02,16.82,16.38,1,8,4899.88,79.88
+South,South Atlantic,631,37193,58.94,3.73,44.69,30.59,25.01,15.96,16.18,2,8,4649.12,78.88
+Midwest,West North Central,541,31934,59.03,3.76,42.7,27.36,25.53,13.7,13.87,3,7,4562.0,77.29
+Northeast,New England,446,25948,58.18,3.72,39.69,25.78,24.15,11.13,11.44,4,6,4324.67,74.33
+Midwest,East North Central,396,23650,59.72,3.79,45.71,23.48,25.54,10.15,10.15,5,5,4730.0,79.2
+West,Pacific,379,23090,60.92,3.78,45.12,27.7,26.22,9.91,9.72,6,5,4618.0,75.8
+South,East South Central,325,19318,59.44,3.76,41.85,25.54,26.49,8.29,8.33,7,4,4829.5,81.25
+South,West South Central,315,18764,59.57,3.74,43.17,26.98,23.76,8.05,8.08,8,4,4691.0,78.75
+Northeast,Middle Atlantic,228,13985,61.34,3.77,42.11,25.44,25.13,6.0,5.85,9,3,4661.67,76.0

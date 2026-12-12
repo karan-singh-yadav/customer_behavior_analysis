@@ -1,0 +1,6 @@
+previous_purchases_band,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+1,83,4853,58.47,3.84,37.35,18.07,1.0,2.08,2.13,5
+2-10,701,42711,60.93,3.77,40.8,24.11,5.81,18.32,17.97,4
+11-25,1181,69555,58.9,3.73,44.71,27.43,18.06,29.84,30.28,1
+26-40,1170,69372,59.29,3.74,41.79,28.89,32.95,29.76,30.0,2
+41+,765,46590,60.9,3.77,44.84,27.06,45.54,19.99,19.62,3

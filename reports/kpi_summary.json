@@ -1,0 +1,17 @@
+{
+  "orders": 3900,
+  "customers": 3900,
+  "total_revenue": 233081,
+  "average_order_value": 59.76,
+  "median_order_value": 60.0,
+  "min_order_value": 20,
+  "max_order_value": 100,
+  "avg_review_rating": 3.75,
+  "discount_rate_pct": 43.0,
+  "subscriber_rate_pct": 27.0,
+  "loyal_customer_pct": 79.9,
+  "avg_previous_purchases": 25.35,
+  "categories": 4,
+  "products": 25,
+  "states": 50
+}

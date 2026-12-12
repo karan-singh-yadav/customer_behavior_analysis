@@ -1,0 +1,8 @@
+frequency_of_purchases,purchase_frequency_days,customers,revenue,aov
+Weekly,7,539,31786.0,58.97
+Bi-Weekly,14,547,33200.0,60.69
+Fortnightly,14,542,32007.0,59.05
+Monthly,30,553,32810.0,59.33
+Every 3 Months,90,584,35088.0,60.08
+Quarterly,90,563,33771.0,59.98
+Annually,365,572,34419.0,60.17

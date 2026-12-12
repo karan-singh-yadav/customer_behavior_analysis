@@ -1,0 +1,5 @@
+category,orders,discount_rate_pct,aov_discounted,aov_full_price,aov_diff,welch_p_value,bonferroni_significant_0.05
+Outerwear,324,44.444,55.319,58.656,-3.336,0.225,False
+Accessories,1240,43.79,58.49,60.89,-2.4,0.072,False
+Footwear,599,43.239,61.799,59.079,2.72,0.161,False
+Clothing,1737,42.084,59.752,60.224,-0.471,0.684,False

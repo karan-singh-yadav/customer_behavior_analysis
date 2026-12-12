@@ -1,0 +1,3 @@
+subscription_status,full_price_orders,discounted_orders,orders,discount_rate_pct
+Yes,0,1053,1053,100.0
+No,2223,624,2847,21.92

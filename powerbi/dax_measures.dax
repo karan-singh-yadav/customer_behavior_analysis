@@ -1,0 +1,144 @@
+// =============================================================================
+// BehavioPredict - DAX measures
+// STATUS: written against the exported star schema (data/processed/powerbi/*.csv).
+//         NOT executed in Power BI Desktop (not available where this was built).
+//         After pasting, compare every measure with powerbi/expected_values.csv.
+// Create a blank table "_Measures" (Enter Data) and add these as measures there.
+// Percentage measures return fractions: set Format = Percentage (2 decimals).
+// expected_values.csv lists percentages in percentage points (43.0 == 43.00%).
+// There is NO date column in the data, so no time-intelligence measures exist
+// (MoM, YoY, YTD, targets). There is NO cost data, so no profit/margin measures.
+// =============================================================================
+
+// ------------------------------- Core sales ---------------------------------
+Total Revenue = SUM ( fact_purchases[purchase_amount] )
+
+Orders = COUNTROWS ( fact_purchases )
+
+Customers = DISTINCTCOUNT ( fact_purchases[customer_id] )
+
+Average Order Value = DIVIDE ( [Total Revenue], [Orders] )
+
+Median Order Value = MEDIAN ( fact_purchases[purchase_amount] )
+
+Average Rating = AVERAGE ( fact_purchases[review_rating] )
+
+States Active = DISTINCTCOUNT ( fact_purchases[state] )
+
+Products Sold = DISTINCTCOUNT ( fact_purchases[item_purchased] )
+
+Revenue per State = DIVIDE ( [Total Revenue], [States Active] )
+
+Revenue per Product = DIVIDE ( [Total Revenue], [Products Sold] )
+
+// ------------------------------- Share / rank --------------------------------
+Revenue Share % =
+DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALLSELECTED () ) )
+
+Order Share % =
+DIVIDE ( [Orders], CALCULATE ( [Orders], ALLSELECTED () ) )
+
+AOV Index (100 = average) =
+DIVIDE ( [Average Order Value], CALCULATE ( [Average Order Value], ALLSELECTED () ) ) * 100
+
+Product Revenue Rank =
+RANKX ( ALLSELECTED ( dim_product[item_purchased] ), [Total Revenue], , DESC, Skip )
+
+State Revenue Rank =
+RANKX ( ALLSELECTED ( dim_geography[state] ), [Total Revenue], , DESC, Skip )
+
+// Pareto running total over the product ranking (ties broken alphabetically,
+// matching the SQL and Python implementations).
+Cumulative Revenue Share % =
+VAR _item = MAX ( dim_product[item_purchased] )
+VAR _rev  = [Total Revenue]
+VAR _all  = ALLSELECTED ( dim_product[item_purchased] )
+VAR _cum  =
+    SUMX (
+        FILTER (
+            _all,
+            VAR _r = [Total Revenue]
+            RETURN _r > _rev || ( _r = _rev && dim_product[item_purchased] <= _item )
+        ),
+        [Total Revenue]
+    )
+RETURN
+    DIVIDE ( _cum, CALCULATE ( [Total Revenue], ALLSELECTED ( dim_product[item_purchased] ) ) )
+
+// ------------------------------- Discounts -----------------------------------
+Discounted Orders =
+CALCULATE ( [Orders], fact_purchases[discount_applied] = "Yes" )
+
+Discount Rate % = DIVIDE ( [Discounted Orders], [Orders] )
+
+Revenue (Discounted) =
+CALCULATE ( [Total Revenue], fact_purchases[discount_applied] = "Yes" )
+
+Revenue (Full Price) =
+CALCULATE ( [Total Revenue], fact_purchases[discount_applied] = "No" )
+
+AOV (Discounted) =
+CALCULATE ( [Average Order Value], fact_purchases[discount_applied] = "Yes" )
+
+AOV (Full Price) =
+CALCULATE ( [Average Order Value], fact_purchases[discount_applied] = "No" )
+
+AOV Gap (Discounted - Full Price) = [AOV (Discounted)] - [AOV (Full Price)]
+
+// Quality-risk proxy (NOT profit): top-10 revenue products rated below the overall average.
+Rating vs Overall =
+[Average Rating] - CALCULATE ( [Average Rating], ALLSELECTED () )
+
+Quality Watchlist Flag =
+IF ( [Product Revenue Rank] <= 10 && [Rating vs Overall] < 0, "Watch", "OK" )
+
+// ------------------------------- Customers -----------------------------------
+Subscribers = CALCULATE ( [Customers], fact_purchases[subscription_status] = "Yes" )
+
+Subscriber Rate % = DIVIDE ( [Subscribers], [Customers] )
+
+Loyal Customers = CALCULATE ( [Customers], fact_purchases[customer_segment] = "Loyal" )
+
+Loyal Customer % = DIVIDE ( [Loyal Customers], [Customers] )
+
+AOV (Subscribers) =
+CALCULATE ( [Average Order Value], fact_purchases[subscription_status] = "Yes" )
+
+AOV (Non-subscribers) =
+CALCULATE ( [Average Order Value], fact_purchases[subscription_status] = "No" )
+
+Avg Previous Purchases = AVERAGE ( fact_purchases[previous_purchases] )
+
+// Share of revenue from the top X% of customers (ranked by order value, then customer_id).
+Top 20% Customers Revenue Share =
+VAR _n = [Customers]
+VAR _k = INT ( _n * 0.2 )
+VAR _top =
+    TOPN (
+        _k,
+        VALUES ( fact_purchases[customer_id] ),
+        CALCULATE ( SUM ( fact_purchases[purchase_amount] ) ), DESC,
+        fact_purchases[customer_id], ASC
+    )
+RETURN
+    DIVIDE ( CALCULATE ( [Total Revenue], _top ), [Total Revenue] )
+
+Top 10% Customers Revenue Share =
+VAR _k = INT ( [Customers] * 0.1 )
+VAR _top =
+    TOPN ( _k, VALUES ( fact_purchases[customer_id] ),
+           CALCULATE ( SUM ( fact_purchases[purchase_amount] ) ), DESC,
+           fact_purchases[customer_id], ASC )
+RETURN DIVIDE ( CALCULATE ( [Total Revenue], _top ), [Total Revenue] )
+
+// Indicative only: observed ticket repeated at the STATED purchase frequency (assumption-based).
+Indicative Annual Spend = SUM ( fact_purchases[indicative_annual_spend] )
+
+// ------------------------------- Titles / helpers ---------------------------
+Selected Scope =
+VAR _c = SELECTEDVALUE ( dim_product[category], "All categories" )
+VAR _r = SELECTEDVALUE ( dim_geography[region], "All regions" )
+RETURN _c & " | " & _r
+
+Data Note =
+"Source: customer_shopping_behavior.csv (3,900 purchases, one per customer). No dates, costs or marketing data."

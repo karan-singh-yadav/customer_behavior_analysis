@@ -1,0 +1,26 @@
+test,method,metric,statistic,p_value,effect,n,significant_at_0.05
+Order value: discounted vs full price,Welch t-test,purchase_amount,-1.112,0.2661,mean diff -0.85 (Yes - No); Cohen d -0.036,3900,False
+Order value: subscribers vs non-subscribers,Welch t-test,purchase_amount,-0.44,0.6603,mean diff -0.37 (Yes - No); Cohen d -0.016,3900,False
+Order value: male vs female,Welch t-test,purchase_amount,-0.882,0.3778,mean diff -0.71 (Male - Female); Cohen d -0.030,3900,False
+Rating: discounted vs full price,Welch t-test,review_rating,-0.773,0.4397,mean diff -0.02 (Yes - No); Cohen d -0.025,3900,False
+Rating: subscribers vs non-subscribers,Welch t-test,review_rating,-0.136,0.8916,mean diff -0.00 (Yes - No); Cohen d -0.005,3900,False
+Order value across category,One-way ANOVA,purchase_amount,1.454,0.2252,eta^2 0.0011 (4 groups),3900,False
+Order value across product,One-way ANOVA,purchase_amount,0.804,0.7354,eta^2 0.0050 (25 groups),3900,False
+Order value across region,One-way ANOVA,purchase_amount,1.662,0.173,eta^2 0.0013 (4 groups),3900,False
+Order value across state,One-way ANOVA,purchase_amount,1.272,0.09733,eta^2 0.0159 (50 groups),3900,False
+Order value across season,One-way ANOVA,purchase_amount,3.746,0.01058,eta^2 0.0029 (4 groups),3900,True
+Order value across age group,One-way ANOVA,purchase_amount,0.665,0.5733,eta^2 0.0005 (4 groups),3900,False
+Order value across customer segment,One-way ANOVA,purchase_amount,1.115,0.3281,eta^2 0.0006 (3 groups),3900,False
+Order value across shipping type,One-way ANOVA,purchase_amount,1.124,0.3451,eta^2 0.0014 (6 groups),3900,False
+Order value across payment method,One-way ANOVA,purchase_amount,0.54,0.7465,eta^2 0.0007 (6 groups),3900,False
+Order value across purchase frequency,One-way ANOVA,purchase_amount,0.407,0.8749,eta^2 0.0006 (7 groups),3900,False
+Rating across category,One-way ANOVA,review_rating,2.027,0.1079,eta^2 0.0016 (4 groups),3900,False
+Rating across product,One-way ANOVA,review_rating,0.858,0.6626,eta^2 0.0053 (25 groups),3900,False
+Order counts evenly spread across products (goodness of fit),Chi-square goodness of fit (uniform),item_purchased,19.436,0.7284,orders per product 124-171 (mean 156.0),3900,False
+Order counts evenly spread across Accessories products,Chi-square goodness of fit (uniform),item_purchased,4.555,0.7141,orders per product 140-171 (mean 155.0),1240,False
+Order counts evenly spread across Clothing products,Chi-square goodness of fit (uniform),item_purchased,11.949,0.2885,orders per product 124-171 (mean 157.9),1737,False
+Order counts evenly spread across Footwear products,Chi-square goodness of fit (uniform),item_purchased,1.073,0.7835,orders per product 144-160 (mean 149.8),599,False
+Order counts evenly spread across Outerwear products,Chi-square goodness of fit (uniform),item_purchased,0.012,0.9115,orders per product 161-163 (mean 162.0),324,False
+Subscription vs customer segment,Chi-square independence,subscription_status x customer_segment,7.578,0.02262,Cramer's V 0.044,3900,True
+Discount vs subscription,Chi-square independence,discount_applied x subscription_status,1908.921,0.0,Cramer's V 0.700,3900,True
+Discount vs category,Chi-square independence,discount_applied x category,1.2,0.7529,Cramer's V 0.018,3900,False

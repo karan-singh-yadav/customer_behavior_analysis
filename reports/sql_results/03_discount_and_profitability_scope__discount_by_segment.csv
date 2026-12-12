@@ -1,0 +1,4 @@
+customer_segment,orders,discount_rate_pct,aov_discounted,aov_full_price
+New,83,37.35,56.77,59.48
+Returning,701,40.8,59.43,61.96
+Loyal,3116,43.65,59.3,59.72

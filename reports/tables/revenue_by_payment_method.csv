@@ -1,0 +1,7 @@
+payment_method,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Credit Card,671,40310,60.07,3.79,41.73,26.68,25.59,17.29,17.21,1
+PayPal,677,40109,59.25,3.75,41.36,26.59,25.51,17.21,17.36,2
+Cash,670,40002,59.7,3.75,42.24,25.82,25.25,17.16,17.18,3
+Debit Card,636,38742,60.92,3.76,45.44,29.87,25.56,16.62,16.31,4
+Venmo,634,37374,58.95,3.75,45.11,27.44,25.65,16.03,16.26,5
+Bank Transfer,612,36544,59.71,3.7,42.32,25.65,24.5,15.68,15.69,6

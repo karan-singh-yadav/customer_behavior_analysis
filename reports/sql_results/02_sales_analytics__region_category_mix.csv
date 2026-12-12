@@ -1,0 +1,17 @@
+region,category,revenue,pct_of_region_revenue
+Midwest,Clothing,23981.0,43.14
+Midwest,Accessories,17252.0,31.04
+Midwest,Footwear,9874.0,17.76
+Midwest,Outerwear,4477.0,8.05
+Northeast,Clothing,18197.0,45.57
+Northeast,Accessories,12163.0,30.46
+Northeast,Footwear,6478.0,16.22
+Northeast,Outerwear,3095.0,7.75
+South,Clothing,33432.0,44.41
+South,Accessories,24935.0,33.13
+South,Footwear,11225.0,14.91
+South,Outerwear,5683.0,7.55
+West,Clothing,28654.0,46.0
+West,Accessories,19850.0,31.87
+West,Footwear,8516.0,13.67
+West,Outerwear,5269.0,8.46

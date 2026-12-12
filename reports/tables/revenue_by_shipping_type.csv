@@ -1,0 +1,7 @@
+shipping_type,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+Free Shipping,675,40777,60.41,3.72,41.19,26.22,24.74,17.49,17.31,1
+Express,646,39067,60.48,3.77,43.19,29.41,25.5,16.76,16.56,2
+Store Pickup,650,38931,59.89,3.71,43.85,29.23,24.8,16.7,16.67,3
+Standard,654,38233,58.46,3.82,43.58,26.76,26.23,16.4,16.77,4
+2-Day Shipping,627,38080,60.73,3.77,40.67,24.4,26.11,16.34,16.08,5
+Next Day Air,648,37993,58.63,3.72,45.52,25.93,24.77,16.3,16.62,6

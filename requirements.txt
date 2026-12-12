@@ -1,0 +1,15 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+scipy>=1.11
+SQLAlchemy>=2.0
+psycopg2-binary>=2.9
+pytest>=8.0
+# Optional: lets you run the full PostgreSQL stage without installing Postgres
+# (downloads an embedded PostgreSQL 16 server). Used with `--embedded`.
+pgserver>=0.1.4
+# Optional: only needed to re-execute the notebook
+nbconvert>=7.0
+ipykernel>=6.0
+nbformat>=5.9

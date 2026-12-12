@@ -1,0 +1,5 @@
+category,products,orders,revenue,revenue_per_product,aov,revenue_share_pct,revenue_rank
+Clothing,11,1737,104264.0,9478.55,60.03,44.73,1
+Accessories,8,1240,74200.0,9275.0,59.84,31.83,2
+Footwear,4,599,36093.0,9023.25,60.26,15.49,3
+Outerwear,2,324,18524.0,9262.0,57.17,7.95,4

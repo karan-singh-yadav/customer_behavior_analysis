@@ -1,0 +1,50 @@
+measure,filter_context,expected_value
+[Total Revenue],none,233081.0
+[Orders],none,3900.0
+[Customers],none,3900.0
+[Average Order Value],none,59.76
+[Average Rating],none,3.75
+[Discount Rate %],none,43.0
+[Subscriber Rate %],none,27.0
+[Loyal Customer %],none,79.9
+[Total Revenue],category = Clothing,104264.0
+[Average Order Value],category = Clothing,60.03
+[Total Revenue],category = Accessories,74200.0
+[Average Order Value],category = Accessories,59.84
+[Total Revenue],category = Footwear,36093.0
+[Average Order Value],category = Footwear,60.26
+[Total Revenue],category = Outerwear,18524.0
+[Average Order Value],category = Outerwear,57.17
+[Total Revenue],region = South,75275.0
+[Average Order Value],region = South,59.23
+[Total Revenue],region = West,62289.0
+[Average Order Value],region = West,61.19
+[Total Revenue],region = Midwest,55584.0
+[Average Order Value],region = Midwest,59.32
+[Total Revenue],region = Northeast,39933.0
+[Average Order Value],region = Northeast,59.25
+[Total Revenue],customer_segment = Loyal,185517.0
+[Average Order Value],customer_segment = Loyal,59.54
+[Total Revenue],customer_segment = Returning,42711.0
+[Average Order Value],customer_segment = Returning,60.93
+[Total Revenue],customer_segment = New,4853.0
+[Average Order Value],customer_segment = New,58.47
+[Total Revenue],season = Fall,60018.0
+[Average Order Value],season = Fall,61.56
+[Total Revenue],season = Spring,58679.0
+[Average Order Value],season = Spring,58.74
+[Total Revenue],season = Winter,58607.0
+[Average Order Value],season = Winter,60.36
+[Total Revenue],season = Summer,55777.0
+[Average Order Value],season = Summer,58.41
+[Total Revenue],discount_applied = No,133670.0
+[Average Order Value],discount_applied = No,60.13
+[Total Revenue],discount_applied = Yes,99411.0
+[Average Order Value],discount_applied = Yes,59.28
+[Top 10% Customers Revenue Share],none,16.15
+[Top 20% Customers Revenue Share],none,30.99
+[Top 50% Customers Revenue Share],none,67.23
+[Revenue per State],region = South,4704.69
+[Revenue per State],region = West,4791.46
+[Revenue per State],region = Midwest,4632.0
+[Revenue per State],region = Northeast,4437.0

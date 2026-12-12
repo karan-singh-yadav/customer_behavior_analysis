@@ -1,0 +1,5 @@
+category,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank,products,revenue_per_product,orders_per_product
+Clothing,1737,104264,60.03,3.72,42.08,26.31,25.2,44.73,44.54,1,11,9478.55,157.91
+Accessories,1240,74200,59.84,3.77,43.79,26.94,25.73,31.83,31.79,2,8,9275.0,155.0
+Footwear,599,36093,60.26,3.79,43.24,28.55,25.23,15.49,15.36,3,4,9023.25,149.75
+Outerwear,324,18524,57.17,3.75,44.44,28.09,24.96,7.95,8.31,4,2,9262.0,162.0

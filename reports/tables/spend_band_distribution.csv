@@ -1,0 +1,4 @@
+spend_band,orders,revenue,aov,avg_rating,discount_rate_pct,subscriber_rate_pct,avg_previous_purchases,revenue_share_pct,order_share_pct,revenue_rank
+High (>70),1447,123945,85.66,3.78,41.95,26.47,25.22,53.18,37.1,1
+Medium (41-70),1393,77364,55.54,3.72,43.43,27.57,25.58,33.19,35.72,2
+Low (<=40),1060,31772,29.97,3.75,43.87,26.98,25.22,13.63,27.18,3
