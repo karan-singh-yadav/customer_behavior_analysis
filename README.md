@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # BehavioPredict - Customer Behavior & Sales Analytics
 
 An end-to-end analytics project on retail customer purchases: **Python** (cleaning, validation, KPIs, statistics, EDA),
